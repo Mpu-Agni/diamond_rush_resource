@@ -21,4 +21,17 @@ This repository contains my analysis of the classic Nokia game **Diamond Rush**.
 
 ---
 
+## Remove sprite background color
+
+Install Pillow and run the Python utility with an input folder and an output folder:
+
+```bash
+python3 -m pip install Pillow
+python3 programs/remove_sprite_color.py resources/sprite resources/sprite_transparent
+```
+
+The script recursively converts exact `#ff00ff` pixels to fully transparent pixels in PNG files, preserving other colors, alpha values, filenames, and subfolder structure. Source files are unchanged; non-PNG files are ignored. Existing output PNG files are overwritten. The output folder must be outside the input folder.
+
+---
+
 Contributions (issues, pull requests) to expand the analysis are welcome!
